@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Smart QR File Hub",
+  "description": "An application to upload files, store them on Google Drive, and instantly generate shareable QR codes for easy access.",
+  "requestFramePermissions": []
+}
